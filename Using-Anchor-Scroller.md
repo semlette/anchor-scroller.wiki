@@ -15,7 +15,7 @@ new AnchorScroller();
 
 ### As global variable
 ```html
-<script src="https://unpkg.com/anchor-scroller@1.0.0/distribution/AnchorScroller.js"></script>
+<script src="https://unpkg.com/anchor-scroller@1.1.0/distribution/AnchorScroller.js"></script>
 <script>
  new AnchorScroller();
 </script>
