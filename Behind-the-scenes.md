@@ -1,0 +1,3 @@
+## What it does, how it works
+
+Once Anchor Scroller is initialised, it will listen for clicks in the document. If the click target's node type is equal to "a" it will create a new [`Scroller`](https://github.com/semlette/anchor-scroller/blob/master/source/Scroller.ts) instance which handles the scrolling. The Scroller instance has a `time` property, which will be incremented every frame, until it has reached the value of `duration`. If it haven't, it will scroll to the return value of `animate`. When it's scrolling it will test if the window's scrolling position is not equal to `Math.floor(animate(...))` or `Math.ceil(animate(...))`. If it doesn't match any of those values, it's because the user has scrolled. If so, the Scroller will cancel the animation.
