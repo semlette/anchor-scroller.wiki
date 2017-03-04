@@ -15,7 +15,7 @@ new AnchorScroller();
 
 ### As global variable
 ```html
-<script src="https://unpkg.com/anchor-scroller@1.1.0/distribution/AnchorScroller.js"></script>
+<script src="https://unpkg.com/anchor-scroller@1.2.0/distribution/AnchorScroller.js"></script>
 <script>
  new AnchorScroller();
 </script>
@@ -36,9 +36,10 @@ You can pass an optional options object to tweak Anchor Scroller's behaviour.
 
 
 #### Animation
-Type: `function(time: number, start: number, change: number, duration: number): number`
 
-Default:
+###### Type: `function(time: number, start: number, change: number, duration: number): number`
+
+###### Default:
 ```javascript
 function (time, start, change, duration) {
   return ((time /= duration / 2) < 1)
@@ -47,7 +48,7 @@ function (time, start, change, duration) {
 }
 ```
 
-Example: 
+###### Example: 
 ```javascript
 new AnchorScroller({
   animation: function (time, start, change, duration) {}
@@ -57,11 +58,12 @@ new AnchorScroller({
 Anchor Scroller provides an easing animation out of the box, but can be replaced with the animation option. [Robert Penner has made some good ones](http://robertpenner.com/easing/).
 
 #### Check parent element
-Type: `boolean`
 
-Default: `false`
+###### Type: `boolean`
 
-Example:
+###### Default: `false`
+
+###### Example:
 ```javascript
 new AnchorScroller({
   checkParent: true 
@@ -79,11 +81,12 @@ If you have markup like this and click on `Scroll to my anchor`, you will click 
 ```
 
 #### Class
-Type: `string | undefined`
 
-Default: `undefined`
+###### Type: `string | undefined`
 
-Example:
+###### Default: `undefined`
+
+###### Example:
 ```javascript
 new AnchorScroller({
   class: 'anchor-scroll'
@@ -96,11 +99,11 @@ You can make Anchor Scroller only react on elements with a certain class by pass
 
 ##### Increment
 
-Type: `number`
+###### Type: `number`
 
-Default: `25`
+###### Default: `25`
 
-Example:
+###### Example:
 ```javascript
 new AnchorScroller({
   time: {
@@ -111,11 +114,11 @@ new AnchorScroller({
 
 ##### Duration
 
-Type: `number`
+###### Type: `number`
 
-Default: `1500`
+###### Default: `1500`
 
-Example:
+###### Example:
 ```javascript
 new AnchorScroller({
   time: {
@@ -126,10 +129,32 @@ new AnchorScroller({
 
 ### Methods
 
-#### destroy
+#### `.destroy`
+If you no longer need Anchor Scroller to run, just run the `destroy` method and it will stop.
+
+###### Usage:
+```typescript
+declare function destroy(): void;
+```
+
+###### Example:
 ```javascript
 const scroller = new AnchorScroller();
 
 scroller.destroy();
 ```
-If you no longer need Anchor Scroller to run, just run the `destroy` method and it will stop.
+
+#### `.scroll`
+Scrolls the page to given position.
+
+###### Usage:
+```typescript
+declare function scroll(to: number): void;
+```
+
+###### Example:
+```javascript
+const scroller = new AnchorScroller();
+
+scroller.scroll(1000);
+```
