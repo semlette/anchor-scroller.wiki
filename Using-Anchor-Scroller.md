@@ -132,7 +132,7 @@ new AnchorScroller({
 #### `.destroy`
 If you no longer need Anchor Scroller to run, just run the `destroy` method and it will stop.
 
-###### Usage:
+###### Type:
 ```typescript
 declare function destroy(): void;
 ```
@@ -147,7 +147,7 @@ scroller.destroy();
 #### `.scroll`
 Scrolls the page to given position.
 
-###### Usage:
+###### Type:
 ```typescript
 declare function scroll(to: number): void;
 ```
