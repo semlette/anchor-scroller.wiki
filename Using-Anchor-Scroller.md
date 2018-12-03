@@ -10,14 +10,14 @@ yarn add anchor-scroller
 ```javascript
 import AnchorScroller from 'anchor-scroller';
 
-new AnchorScroller();
+AnchorScroller();
 ```
 
 ### As global variable
 ```html
 <script src="https://unpkg.com/anchor-scroller@1.2.1/distribution/AnchorScroller.js"></script>
 <script>
- new AnchorScroller();
+AnchorScroller();
 </script>
 ```
 
@@ -27,7 +27,7 @@ new AnchorScroller();
 Anchor Scroller needs to be initialised to work. To do so, use the `new` keyword
 
 ```javascript
-const scroller = new AnchorScroller(/* options parameter */);
+const scroller = AnchorScroller(/* options parameter */);
 ```
 
 ### Options
@@ -50,7 +50,7 @@ function (time, start, change, duration) {
 
 ###### Example: 
 ```javascript
-new AnchorScroller({
+AnchorScroller({
   animation: function (time, start, change, duration) {}
 })
 ```
@@ -65,7 +65,7 @@ Anchor Scroller provides an easing animation out of the box, but can be replaced
 
 ###### Example:
 ```javascript
-new AnchorScroller({
+AnchorScroller({
   checkParent: true 
 })
 ```
@@ -88,7 +88,7 @@ If you have markup like this and click on `Scroll to my anchor`, you will click 
 
 ###### Example:
 ```javascript
-new AnchorScroller({
+AnchorScroller({
   class: 'anchor-scroll'
 })
 ```
@@ -105,7 +105,7 @@ You can make Anchor Scroller only react on elements with a certain class by pass
 
 ###### Example:
 ```javascript
-new AnchorScroller({
+AnchorScroller({
   time: {
     increment: 25
   }
@@ -120,7 +120,7 @@ new AnchorScroller({
 
 ###### Example:
 ```javascript
-new AnchorScroller({
+AnchorScroller({
   time: {
     duration: 1500
   }
@@ -139,7 +139,7 @@ declare function destroy(): void;
 
 ###### Example:
 ```javascript
-const scroller = new AnchorScroller();
+const scroller = AnchorScroller();
 
 scroller.destroy();
 ```
@@ -154,7 +154,7 @@ declare function scroll(to: number): void;
 
 ###### Example:
 ```javascript
-const scroller = new AnchorScroller();
+const scroller = AnchorScroller();
 
 scroller.scroll(1000);
 ```
